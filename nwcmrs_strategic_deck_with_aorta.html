@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="cs" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NWCMRS a.s. — Strategický pohled & Aorta</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#0a0a0c',
+                        cardbg: '#141418',
+                        accent: '#e11d48'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .slide { display: none; }
+        .slide.active { display: flex; }
+    </style>
+</head>
+<body class="h-full bg-darkbg text-gray-100 flex flex-col justify-between overflow-x-hidden">
+
+    <!-- Top Bar Navigation -->
+    <header class="w-full px-6 py-4 border-b border-gray-800 flex justify-between items-center bg-cardbg/85 backdrop-blur-md sticky top-0 z-50">
+        <div class="flex items-center space-x-3">
+            <span class="bg-accent text-white text-xs font-bold px-2.5 py-1 rounded tracking-wider">NWCMRS</span>
+            <span class="text-sm font-medium text-gray-300">Strategický pohled & Deal-Flow Engine</span>
+        </div>
+        <div class="flex items-center space-x-4">
+            <span id="slide-counter" class="text-xs text-gray-400 font-mono">1 / 7</span>
+            <div class="flex space-x-1">
+                <button onclick="prevSlide()" class="p-2 rounded bg-gray-800 hover:bg-gray-700 text-gray-300 transition focus:outline-none" aria-label="Předchozí slide">
+                    &larr;
+                </button>
+                <button onclick="nextSlide()" class="p-2 rounded bg-gray-800 hover:bg-gray-700 text-gray-300 transition focus:outline-none" aria-label="Další slide">
+                    &rarr;
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Slide Container -->
+    <main class="flex-1 max-w-6xl w-full mx-auto p-6 md:p-12 flex flex-col justify-center">
+
+        <!-- SLIDE 1: Title & Metrics -->
+        <section class="slide active flex-col justify-center space-y-8" id="slide-1">
+            <div class="space-y-3">
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white">NWCMRS a.s.</h1>
+                <p class="text-xl text-gray-400 font-light">9 projektů, jedno vydavatelství — Core assets a páky pro tvorbu hodnoty</p>
+                <p class="text-xs text-gray-500 uppercase tracking-widest pt-2">Podklad pro pracovní pohovor | Veronika Trčková, MBA | Srpen 2026</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+                <!-- Metric 1 -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl relative overflow-hidden shadow-lg">
+                    <div class="text-4xl md:text-5xl font-black text-accent mb-2">70M</div>
+                    <div class="text-sm font-semibold text-white tracking-wide">views</div>
+                    <div class="text-xs text-gray-400 mt-1">imprese napříč kanály</div>
+                </div>
+                <!-- Metric 2 -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl relative overflow-hidden shadow-lg">
+                    <div class="text-4xl md:text-5xl font-black text-accent mb-2">4M</div>
+                    <div class="text-sm font-semibold text-white tracking-wide">plays</div>
+                    <div class="text-xs text-gray-400 mt-1">reálná přehrání (konverze 5,7 %)</div>
+                </div>
+                <!-- Metric 3 -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl relative overflow-hidden shadow-lg">
+                    <div class="text-4xl md:text-5xl font-black text-white mb-2">100k</div>
+                    <div class="text-sm font-semibold text-gray-200 tracking-wide">subscribers</div>
+                    <div class="text-xs text-gray-400 mt-1">pravidelní odběratelé (podíl 2,5 %)</div>
+                </div>
+            </div>
+            <div class="bg-gray-900/60 border-l-4 border-accent p-4 rounded-r-lg text-sm text-gray-300">
+                <strong>Závěr z čísel:</strong> 70M kontaktů a 4M dokončených poslechů ukazuje, že dosah se reálně převádí na poslech. Skutečná hodnota však leží v konverzi selektivního publika do B2B a M&A deal-flow.
+            </div>
+        </section>
+
+        <!-- SLIDE 2: Portfolio breakdown -->
+        <section class="slide flex-col justify-center space-y-6" id="slide-2">
+            <div class="space-y-2">
+                <h2 class="text-3xl font-bold text-white">Ne všech 9 projektů je stejně cenných</h2>
+                <p class="text-sm text-gray-400">Portfolio rozlišené podle hodnoty publika a míry monetizace</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Core Engines -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl">
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider bg-emerald-950/50 px-2 py-1 rounded">Core Engines</span>
+                    <h3 class="text-lg font-bold text-white mt-2">Insider, Štěpení, NWSLTTR</h3>
+                    <p class="text-xs text-gray-400 mt-1">Bonitní publikum a fungující revenue model zároveň. Chránit prémiovou pozici a škálovat.</p>
+                </div>
+                <!-- Underleveraged -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-wider bg-amber-950/50 px-2 py-1 rounded">Underleveraged</span>
+                    <h3 class="text-lg font-bold text-white mt-2">10:35, Nový Svět</h3>
+                    <p class="text-xs text-gray-400 mt-1">Kvalitní, úzké publikum menší než u vlajkových projektů. Kandidáti na B2B licence a enterprise balíčky.</p>
+                </div>
+                <!-- Option Value -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl">
+                    <span class="text-xs font-bold text-blue-400 uppercase tracking-wider bg-blue-950/50 px-2 py-1 rounded">Option Value ($IP$)</span>
+                    <h3 class="text-lg font-bold text-white mt-2">Wargame: Česko</h3>
+                    <p class="text-xs text-gray-400 mt-1">Nejvýrazněji škálovatelné a licencovatelné IP v portfoliu – scriptovaný formát s potenciálem mimo audio.</p>
+                </div>
+                <!-- Brand Equity -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl">
+                    <span class="text-xs font-bold text-purple-400 uppercase tracking-wider bg-purple-950/50 px-2 py-1 rounded">Brand Equity</span>
+                    <h3 class="text-lg font-bold text-white mt-2">Inbox, #tvrdejunor, Chapter</h3>
+                    <p class="text-xs text-gray-400 mt-1">Komunitní aktivity bez přímého revenue. Nepřímý přínos – akvizice, retence, publicita.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: Strategic Diagnosis -->
+        <section class="slide flex-col justify-center space-y-6" id="slide-3">
+            <div class="space-y-2">
+                <h2 class="text-3xl font-bold text-white">Strategická diagnóza</h2>
+                <p class="text-sm text-gray-400">Core assets vs. Strukturální dluh (Structural Liabilities)</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Assets -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <h3 class="text-sm font-bold text-emerald-400 uppercase tracking-wider">Core Assets (Síla)</h3>
+                    <ul class="space-y-2 text-xs text-gray-300">
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Ověřené měřítko: 70M views, 4M přehrání, 100k odběratelů.</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Diverzifikovaný bench: Tváře jako Jirsa, Půr, Malá, Kofroň, Šnobr.</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Chapter jako opakovaný rituál a offline komunitní vazba.</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Partnerský model se zavedenými hráči (DATARUN).</li>
+                    </ul>
+                </div>
+                <!-- Liabilities -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <h3 class="text-sm font-bold text-rose-400 uppercase tracking-wider">Structural Liabilities (Rizika)</h3>
+                    <ul class="space-y-2 text-xs text-gray-300">
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Koncentrace kolem Tomáše Jirsy (centrální uzel všech projektů).</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Tváře jsou na volné bázi bez exkluzivity či majetkového podílu.</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Data a komunity leží na platformách třetích stran (Herohero, Spotify).</li>
+                        <li class="flex items-start"><span class="text-accent mr-2">&#9632;</span> Fragmentace pozornosti mezi 9 souběžnými projekty.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: Monetization 2.0 -->
+        <section class="slide flex-col justify-center space-y-6" id="slide-4">
+            <div class="space-y-2">
+                <h2 class="text-3xl font-bold text-white">Monetizace 2.0: Tři nové vrstvy příjmu</h2>
+                <p class="text-sm text-gray-400">Produkce, obchod a rozšíření portfolia</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 1 -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <div class="text-accent font-bold text-xs uppercase tracking-wider">Produkce</div>
+                    <h3 class="text-lg font-bold text-white">Video studio s datovou vrstvou</h3>
+                    <p class="text-xs text-gray-400">Virtuální projekce grafiky a analytiky za hosty v prémiových pořadech (Insider, Štěpení, Aorta) na úrovni finálních zpravodajských stanic.</p>
+                </div>
+                <!-- 2 -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <div class="text-accent font-bold text-xs uppercase tracking-wider">Obchod</div>
+                    <h3 class="text-lg font-bold text-white">Segmentovaná cenotvorba</h3>
+                    <p class="text-xs text-gray-400">Tři oddělené ceníky: D2C jednotlivec (citlivý na cenu), B2B Enterprise licence (schvalování firmou, řádově vyšší marže), Chapter exkluzivita.</p>
+                </div>
+                <!-- 3 -->
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <div class="text-accent font-bold text-xs uppercase tracking-wider">Rozšíření</div>
+                    <h3 class="text-lg font-bold text-white">Chapter jako B2B program</h3>
+                    <p class="text-xs text-gray-400">Z příležitostných eventů udělat roční členský program pro C-level partnery pod pravidly Chatham House a uzavřené kulaté stoly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: AORTA — New Product Vertical -->
+        <section class="slide flex-col justify-center space-y-6" id="slide-5">
+            <div class="space-y-2">
+                <div class="flex items-center space-x-3">
+                    <span class="bg-accent/20 text-accent text-xs font-bold px-2.5 py-1 rounded">NOVÝ PRODUKT</span>
+                    <span class="text-xs text-gray-400 uppercase tracking-widest">Trh za ~560 mld. Kč / rok</span>
+                </div>
+                <h2 class="text-3xl font-bold text-white">AORTA: Prasklá tepna českého zdravotnictví</h2>
+                <p class="text-sm text-gray-400">Chybějící vertikála moci a peněz v portfoliu NWCMRS (srovnatelné s energetikou v Štěpení)</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- 1. Proč Aorta -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl space-y-2">
+                    <h3 class="text-sm font-bold text-accent uppercase tracking-wider">1. Strategické doplnění</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        Insider pokrývá politiku, 10:35 obranu, Štěpení energetiku. Zdravotnictví je jediná doména srovnatelné velikosti, kde chybí konfrontační formát. Využívá existující studio a NWSLTTR engine.
+                    </p>
+                </div>
+                <!-- 2. Partneři -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl space-y-2">
+                    <h3 class="text-sm font-bold text-accent uppercase tracking-wider">2. Komerční partneři</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        Inovativní pharma (Pfizer, Roche), soukromé healthcare skupiny (Penta Hospitals, Agel), MedTech IT a právní kanceláře (ROWAN LEGAL, RSM). Sponzoring buduje B2B autoritu.
+                    </p>
+                </div>
+                <!-- 3. Formát & Tým -->
+                <div class="bg-cardbg border border-gray-800 p-5 rounded-xl space-y-2">
+                    <h3 class="text-sm font-bold text-accent uppercase tracking-wider">3. Formátová DNA</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        Žádný lifestyle ani rady pacientům. Sleduje peníze, úhradové vyhlášky a moc. Moderátorská dvojice: Datový žurnalista + byznysový insider z oboru (vzor Šmucler/Šebek).
+                    </p>
+                </div>
+            </div>
+            <div class="bg-gray-900/80 border-l-4 border-accent p-3 rounded-r-lg text-xs text-gray-300">
+                <strong>Synergie s K83 / PP Partners:</strong> Rozhovory se šéfy nemocnic a fondů fungují jako nejefektivnější M&A deal-flow a "cold-calling" nástroj pro konzultační byznys v CEE.
+            </div>
+        </section>
+
+        <!-- SLIDE 6: Deal-Flow Engine & Aorta -->
+        <section class="slide flex-col justify-center space-y-6" id="slide-6">
+            <div class="space-y-2">
+                <h2 class="text-3xl font-bold text-white">Deal-Flow Engine & PP Partners Synergie</h2>
+                <p class="text-sm text-gray-400">Propojení obsahu s investiční a poradenskou strukturou</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <h3 class="text-sm font-bold text-accent uppercase tracking-wider">Public Affairs & Regulační arbitráž</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        Pořady jako <em>Štěpení</em>, <em>10:35</em> a nová <em>Aorta</em> nejsou novinářské projekty. Jsou to arény, kde stát rozděluje stovky miliard (energetika, obrana, pharma). B2B partneři (Penta, ČEZ, zbrojaři) kupují pozici v debatě z Public Affairs rozpočtů, nikoliv reklamu.
+                    </p>
+                </div>
+                <div class="bg-cardbg border border-gray-800 p-6 rounded-xl space-y-3">
+                    <h3 class="text-sm font-bold text-accent uppercase tracking-wider">M&A Deal-Flow pro K83 / PP Partners</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">
+                        Každý rozhovor s majitelem nemocniční sítě, energetického fondu nebo pharma startupu je nejúčinnější „cold-calling“ nástroj v CEE. Green Room protokol a SSO lead-generation transformují podcasty na přímou pipeline pro investice a konzultace.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 7: Recommendations -->
+        <section class="slide flex-col justify-center space-y-6" id="slide-7">
+            <div class="space-y-2">
+                <h2 class="text-3xl font-bold text-white">Strategická doporučení pro exekutivu</h2>
+                <p class="text-sm text-gray-400">Od portfolia k provázanému institucionálnímu holdingu</p>
+            </div>
+
+            <div class="space-y-3">
+                <div class="bg-cardbg border border-gray-800 p-4 rounded-xl flex items-center space-x-4">
+                    <span class="text-accent font-black text-lg">01</span>
+                    <div class="text-xs text-gray-300"><strong>Content Factory princip:</strong> Asymetrická adaptace natáčení (audio, text pro NWSLTTR, klipy pro sociální sítě).</div>
+                </div>
+                <div class="bg-cardbg border border-gray-800 p-4 rounded-xl flex items-center space-x-4">
+                    <span class="text-accent font-black text-lg">02</span>
+                    <div class="text-xs text-gray-300"><strong>Repozicovat Wargame do B2B:</strong> Korporátní krizová cvičení pro energetiku a obranný sektor + TV/VOD syndikace.</div>
+                </div>
+                <div class="bg-cardbg border border-gray-800 p-4 rounded-xl flex items-center space-x-4">
+                    <span class="text-accent font-black text-lg">03</span>
+                    <div class="text-xs text-gray-300"><strong>Segmentovaná cenotvorba:</strong> Oddělené procesy pro D2C, B2B enterprise licence a Chapter členství.</div>
+                </div>
+                <div class="bg-cardbg border border-gray-800 p-4 rounded-xl flex items-center space-x-4">
+                    <span class="text-accent font-black text-lg">04</span>
+                    <div class="text-xs text-gray-300"><strong>Stabilizovat bench equity modelem:</strong> Profit-share z derivátů (vzor FlightStory, UK) pro klíčové tváře.</div>
+                </div>
+                <div class="bg-cardbg border border-gray-800 p-4 rounded-xl flex items-center space-x-4">
+                    <span class="text-accent font-black text-lg">05</span>
+                    <div class="text-xs text-gray-300"><strong>First-party CRM & SSO:</strong> Jednotné přihlášení a vlastní databáze uživatelů napříč všemi vertikálami.</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Controls -->
+    <footer class="w-full px-6 py-4 border-t border-gray-800 bg-cardbg/85 backdrop-blur-md flex justify-between items-center text-xs text-gray-400">
+        <div>NWCMRS a.s. Desk Pitch</div>
+        <div class="flex space-x-2">
+            <button onclick="goToSlide(1)" class="hover:text-white transition">1</button>
+            <button onclick="goToSlide(2)" class="hover:text-white transition">2</button>
+            <button onclick="goToSlide(3)" class="hover:text-white transition">3</button>
+            <button onclick="goToSlide(4)" class="hover:text-white transition">4</button>
+            <button onclick="goToSlide(5)" class="hover:text-white transition text-accent font-bold">5</button>
+            <button onclick="goToSlide(6)" class="hover:text-white transition">6</button>
+            <button onclick="goToSlide(7)" class="hover:text-white transition">7</button>
+        </div>
+        <div>Veronika Trčková, MBA</div>
+    </footer>
+
+    <!-- Interactive JS Script -->
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 7;
+
+        function updateSlides() {
+            document.querySelectorAll('.slide').forEach((slide, index) => {
+                slide.classList.remove('active');
+                if (index + 1 === currentSlide) {
+                    slide.classList.add('active');
+                }
+            });
+            document.getElementById('slide-counter').innerText = `${currentSlide} / ${totalSlides}`;
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                currentSlide++;
+                updateSlides();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                currentSlide--;
+                updateSlides();
+            }
+        }
+
+        function goToSlide(n) {
+            if (n >= 1 && n <= totalSlides) {
+                currentSlide = n;
+                updateSlides();
+            }
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                prevSlide();
+            }
+        });
+    </script>
+</body>
+</html>
